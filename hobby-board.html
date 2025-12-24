@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Hobby Board</title>
+    <link rel="stylesheet" href="christmas.css">
+</head>
+
+<body>
+    <header class="app-header">
+        <div class="garland">🎄 <span>Hobby Board</span> 🎁</div>
+        <div class="sub">Plan, track and enjoy your hobbies this holiday season</div>
+    </header>
+
+    <div class="container">
+        <div class="controls">
+            <input id="newHobby" type="text" placeholder="Add a hobby (example: Learn guitar)" />
+            <button id="addBtn">Add Hobby</button>
+            <label style="display:flex;align-items:center;gap:8px;color:#fff;margin-left:6px">
+                <span style="font-size:0.9rem">Per page</span>
+                <select id="pageSize"
+                    style="padding:6px;border-radius:6px;background:rgba(255,255,255,0.08);color:#fff;border:1px solid rgba(255,255,255,0.06)">
+                    <option value="4">4</option>
+                    <option value="6" selected>6</option>
+                    <option value="8">8</option>
+                </select>
+            </label>
+            <a href="status-board.html"
+                style="display:inline-block;align-self:center;text-decoration:none;color:#fff;background:rgba(0,0,0,0.16);padding:10px 12px;border-radius:8px;">Open
+                Status Board</a>
+        </div>
+
+        <section class="board" id="board"></section>
+        <nav id="pager" style="display:flex;gap:8px;justify-content:center;margin-top:14px;align-items:center"></nav>
+    </div>
+
+    <div class="snow" aria-hidden="true"></div>
+    <script src="board.js"></script>
+</body>
+
+</html>
