@@ -1,0 +1,58 @@
+/* Christmas theme styles */
+:root{
+  --bg1:#07152b;
+  --bg2:#0b2b1f;
+  --accent:#c62828;
+  --accent2:#2e7d32;
+  --card:#fffaf0;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: radial-gradient(circle at 10% 10%, rgba(255,255,255,0.03), transparent 20%), linear-gradient(160deg,var(--bg1),var(--bg2));
+  color:#fff;
+  min-height:100vh;
+}
+header.app-header{
+  padding:20px 16px;
+  text-align:center;
+  position:relative;
+}
+.garland{
+  font-size:1.8rem;
+  display:inline-block;
+  padding:8px 16px;
+  background: linear-gradient(90deg,#6b0f1a,#2c7a2f);
+  border-radius:999px;
+  box-shadow:0 6px 20px rgba(0,0,0,0.4);
+}
+.garland span{font-weight:700}
+.sub{color:rgba(255,255,255,0.8);font-size:0.95rem;margin-top:6px}
+
+.container{max-width:980px;margin:24px auto;padding:16px}
+.controls{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:18px}
+.controls input[type=text]{flex:1;padding:10px;border-radius:8px;border:2px solid rgba(255,255,255,0.06);background:transparent;color:#fff}
+.controls button{padding:10px 14px;border-radius:8px;border:none;background:var(--accent);color:#fff;cursor:pointer}
+
+.board{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:14px}
+.card{background:var(--card);color:#111;padding:12px;border-radius:12px;box-shadow:0 6px 18px rgba(0,0,0,0.45)}
+.card h3{margin:0 0 8px}
+.meta{display:flex;gap:8px;align-items:center}
+.badge{padding:6px 10px;border-radius:999px;font-weight:600;font-size:0.85rem}
+.badge.not{background:#9e9e9e;color:#fff}
+.badge.progress{background:var(--accent);color:#fff}
+.badge.done{background:var(--accent2);color:#fff}
+.card .actions{display:flex;gap:8px;margin-top:8px}
+.card .actions button{flex:1;padding:8px;border-radius:8px;border:none;cursor:pointer}
+.btn-small{font-size:0.9rem}
+
+.status-panel{background:rgba(255,255,255,0.04);padding:12px;border-radius:10px;color:#fff}
+
+/* Snow animation */
+.snow{pointer-events:none;position:fixed;inset:0;z-index:0}
+.snow span{position:absolute;top:-10%;color:#fff;opacity:0.9;animation:fall linear infinite}
+@keyframes fall{to{transform:translateY(120vh) rotate(360deg)}}
+
+/* small screens */
+@media (max-width:520px){.controls{flex-direction:column}.garland{font-size:1.4rem}}
